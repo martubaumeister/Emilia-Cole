@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans";
+}
+
+body{
+    background-image: url("../materiales/img/home.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right center;
+    border: 4px solid red;
+    height: 600px;
+}
+.opciones{
+    font-size: 100%;
+    text-align: justify;
+    margin: 20px;
+    line-height: 35px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.opt{
+    text-decoration: none;
+    color: black;
+}
+.name{
+    font-size: 35px;
+    padding: 40px 5px ;
+    font-family: "Work Sans";
+    font-weight: 500;
+}
+
+h1{
+    font-size: 69px;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 0px 5px ;
+    margin: 80px 0px;
+    font-family: "Raleway";
+
+}
+.about{
+    background-image: url(../materiales/img/about.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#p1{
+    color: green;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 20px;
+    font-size: 25px;
+    font-weight: lighter;
+}
+#p2{
+     color: green;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 15px;
+}
+.mapa{
+    width: 100%;
+    height: 450px;
+}
+.contact{
+    background-color: white;
+    background-image: none;
+    padding: 250px;
+}
+iframe{
+    width: 100%;
+}
+.name2{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 40px 0px;
+}
+.here{
+    margin: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.contact_info{
+    font-weight: bold;
+    font-size: 20px;
+}
+#contact{
+    color: green;
+    font-size: 15px;
+    margin: 15px 0px;
+}
+.album{
+    margin: 5px 10px;
+}
+.music{
+    background-color: white;
+    background-image: none;
+}
+.video{
+    width: 50%;
+    padding: 20px 0px;
+    margin: 5px 10px;
+}
+.video2{
+    width: 50%;
+    margin: 5px 10px;
+}
+.foto-top{
+    width: 50%;
+    height: 100%;
+}
+.playlist{
+    line-height: 35px;
+    margin: 5px 10px;
+    list-style: none;
+}
+.description{
+    line-height: 20px;
+    font-size: 12px;
+    color: grey;
+    margin: 5px 10px;
+}
+.musica{
+    font-size: 35px;
+    margin: 5px 10px;
+    font-weight: bold;
+
+}
+.foto-top{
+    margin: 5px 10px;
+}
+.margin{
+    margin: 0px;
+}
+#src{
+    color: black;
+    text-decoration: none;
+}
